@@ -16,23 +16,23 @@ First you create an instance with your credentials:
 
 ```js
 var dns01 = require('acme-dns-01-digitalocean').create({
-  token: 'xxxx'
+	baseUrl: 'https://api.digitalocean.com', // default
+	token: 'xxxx'
 });
 ```
 
 Then you can use it with any compatible ACME module,
 such as Greenlock.js or ACME.js.
 
-
 ### Greenlock.js
 
 ```js
 var Greenlock = require('greenlock-express');
 var greenlock = Greenlock.create({
-  challenges: {
-    'dns-01': dns01,
-    // ...
-  }
+	challenges: {
+		'dns-01': dns01
+		// ...
+	}
 });
 ```
 
@@ -40,7 +40,6 @@ See [Greenlock™ Express](https://git.rootprojects.org/root/greenlock-express.j
 and/or [Greenlock.js](https://git.rootprojects.org/root/greenlock.js) documentation for more details.
 
 ### ACME.js
-
 
 ```js
 // TODO
@@ -66,8 +65,9 @@ dns01
   });
 ```
 
-See [acme-challenge-test](https://git.rootprojects.org/root/acme-challenge-test.js)
+See [acme-dns-01-test](https://git.rootprojects.org/root/acme-dns-01-test.js)
 for more implementation details.
+
 # Tests
 
 ```bash
