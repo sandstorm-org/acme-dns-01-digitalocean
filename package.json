@@ -1,6 +1,6 @@
 {
 	"name": "acme-dns-01-digitalocean",
-	"version": "3.0.0",
+	"version": "3.0.1",
 	"description": "Digital Ocean DNS for Let's Encrypt / ACME dns-01 challenges with ACME.js and Greenlock.js",
 	"main": "index.js",
 	"scripts": {
@@ -21,9 +21,8 @@
 	],
 	"author": "AJ ONeal <coolaj86@gmail.com> (https://coolaj86.com/)",
 	"license": "MPL-2.0",
-	"dependencies": {
-	},
+	"dependencies": {},
 	"devDependencies": {
-		"acme-dns-01-test": "^3.2.0"
+		"acme-dns-01-test": "^3.2.1"
 	}
 }
